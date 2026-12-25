@@ -283,7 +283,7 @@ Each entry lists what grows, how it is paced, what is documented, what went wron
 
 ## Systems
 
-Unless marked, this section is **[Judgment]** drawn from the entries above.
+Unless marked, this section is **[Judgment]** drawn from the entries above. The advice on hints following the taught method, and on marking locks honestly, comes from building one small puzzle game with this skill (*Ringing Down*). In that game an automatic solver finished the last level with a sequence no player would remember, so its hints were changed to follow the pattern already taught. No players have tested either point.
 
 ### Story
 
@@ -326,6 +326,8 @@ Shape it as a sawtooth. After each peak, dip below the previous level, then clim
 - Cues must be consistent, then removed on purpose.
 - Bring an old skill back right after a big new one, which tends to push it out of memory.
 - Let players ask for the tool before giving it.
+- Show the lock before the key: the obstacle, then the reason it can't be passed, then later the ability that answers it. Metroidvania maps do this with ledges and doors. It works for story too, when the obstacle is something a character wants.
+- Mark a lock as a lock. An obstacle that looks like a solvable puzzle wastes the player's effort and trust.
 - Text is the last resort. Order of preference: shape of the space, consequence, demonstration, a few words.
 
 ### Loot
@@ -370,6 +372,8 @@ Shape it as a sawtooth. After each peak, dip below the previous level, then clim
 - Leave something behind: knowledge, currency, a line of story, a mark on the world.
 - Offer several kinds of help, neutrally named, changeable at any time, with nothing withheld for using them.
 - Offer help after signs of struggle, but let players ask first.
+- Hints should follow the taught method. A correct step from another method gets players through one room and leaves them lost in the next.
+- Give the idea first and the exact step second. If the current attempt can't succeed, say so and say how far to go back.
 - Avoid double punishment, where losing makes the next attempt harder.
 
 ### Endgame

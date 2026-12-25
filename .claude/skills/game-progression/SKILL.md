@@ -54,6 +54,8 @@ List every mechanic. For each: what does the player already feel the lack of whe
 
 Introduce one idea at a time. When Portal's testers met two at once, they absorbed neither, and Valve split the lesson into extra rooms.
 
+Show the lock before the key. Let players meet something they can't do yet, and understand why, before the ability that answers it arrives. The ability then resolves a question they already hold. Say honestly that it can't be done yet and give them a clear way to set it down, or they will take it for a puzzle they are failing. Then make sure they pass it again once they can do it.
+
 ### 4. Shape the whole
 
 Give each act a different *structure*, not only new scenery: for example open, then focused, then converging. Around the middle, change a rule and the story in the same moment. Between peaks, give relief: something short, easy and different.
@@ -61,6 +63,8 @@ Give each act a different *structure*, not only new scenery: for example open, t
 ### 5. Decide what happens to a stuck player
 
 Pick at least two: another route, a different build, optional help, a hint, or a way to skip. Word help neutrally. Celeste dropped the name "Cheat Mode" and later reworded its description, because the framing itself put players off.
+
+Make hints teach the intended idea, not just any correct answer. A solver, a walkthrough or the shortest route can give a next step that works and teaches nothing, which leaves the player stuck again in the next room. While the player is on the taught path, hint along it. If they have left it but can still finish, help from where they are. If they can't, say how far to step back. Start with the idea, and give the exact move only if they ask again.
 
 ### 6. Design rewards by job
 
