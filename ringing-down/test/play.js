@@ -13,10 +13,11 @@ const args = process.argv.slice(2), shots = args[0] !== '-' && args[0], phone = 
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !/ERR_|Failed to load/.test(m.text())) errors.push(m.text()); });
   await page.route(/fonts\.g/, r => r.abort());
-  if (second) await page.addInitScript(() => {
-    if (!localStorage.getItem('ringing-down-1')) localStorage.setItem('ringing-down-1', JSON.stringify({ ended: true, act: 4, shown: 4, done: { count: { path: [[0]] } } }));
-  });
   await page.goto('file://' + path.resolve(__dirname, '../index.html'));
+  if (second) { // Plant a finished game once. Doing it on every load can overwrite the real save.
+    await page.evaluate(() => localStorage.setItem('ringing-down-1', JSON.stringify({ ended: true, act: 4, shown: 4, done: { count: { path: [[0]] } } })));
+    await page.reload();
+  }
   let n = 0;
   const shot = async name => { if (shots) await page.screenshot({ path: `${shots}/${String(++n).padStart(2, '0')}-${name}.png` }); };
   const look = () => page.evaluate(() => { const g = Game.look(); return { ...g, save: undefined }; });
