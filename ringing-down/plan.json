@@ -1,0 +1,20 @@
+{"title": "Ringing Down (story)", "length_minutes": 32, "beats": [
+{"minute":0,"name":"Counting","adds":["cross"],"uses":[],"reward":"small","tension":1,"power":1,"act":"1"},
+{"minute":1,"name":"A heavy thing","adds":[],"uses":["cross"],"reward":"small","tension":2,"power":1,"act":"1"},
+{"minute":2,"name":"There and back","adds":["home"],"uses":["cross"],"reward":"story","tension":2,"power":2,"act":"1"},
+{"minute":4,"name":"Never twice","adds":["no repeats"],"uses":["cross","home"],"reward":"trophy","tension":4,"power":2,"act":"1"},
+{"minute":6,"name":"Two at once","adds":["pairs"],"uses":["cross"],"reward":"transformative","tension":1,"power":4,"act":"2"},
+{"minute":7,"name":"Backwards","adds":[],"uses":["pairs"],"reward":"small","tension":3,"power":4,"act":"2"},
+{"minute":9,"name":"Harvest supper (free)","adds":[],"uses":["pairs","home","no repeats"],"reward":"trophy","tension":1,"power":4,"act":"2"},
+{"minute":10,"name":"Everyone leads","adds":[],"uses":["pairs","home","no repeats"],"reward":"story","tension":5,"power":5,"act":"2"},
+{"minute":13,"name":"Someone between","adds":["apart"],"uses":["pairs","home"],"reward":"story","tension":3,"power":5,"act":"3"},
+{"minute":14,"name":"What Tam asked (impossible)","adds":[],"uses":["apart"],"reward":"story","tension":5,"power":5,"act":"3"},
+{"minute":15.5,"name":"A letter from the city","adds":[],"uses":["apart","pairs","no repeats"],"reward":"story","tension":6,"power":5,"act":"3"},
+{"minute":17,"name":"For Edda","adds":["empty place"],"uses":["home","no repeats"],"reward":"transformative","tension":3,"power":4,"act":"4"},
+{"minute":19,"name":"What Tam asked (answered)","adds":[],"uses":["empty place","apart"],"reward":"story","tension":2,"power":5,"act":"4"},
+{"minute":20.5,"name":"What hands remember","adds":["again"],"uses":["empty place","pairs"],"reward":"transformative","tension":4,"power":7,"act":"4"},
+{"minute":22.5,"name":"Side by side","adds":[],"uses":["empty place","home"],"reward":"story","tension":4,"power":7,"act":"4"},
+{"minute":24.5,"name":"The turn","adds":["turn"],"uses":["again","empty place"],"reward":"useful","tension":7,"power":7,"act":"4"},
+{"minute":27,"name":"Everything","adds":[],"uses":["cross","pairs","empty place","again","turn","no repeats","home"],"reward":"trophy","tension":9,"power":9,"act":"5"},
+{"minute":29,"name":"The third rope","adds":[],"uses":["cross"],"reward":"story","tension":2,"act":"5"}
+]}

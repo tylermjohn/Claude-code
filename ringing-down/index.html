@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ringing Down</title>
+<meta name="claude:search" content="Ringing Down is a short story puzzle game about bell ringing in a valley that is about to be flooded. Players cross bells past each other, never ringing the same order twice, and every pattern becomes a woven ribbon. It looks like a painted valley at dusk with coloured threads on linen. A narrative logic puzzle game based on English change ringing.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main id="view"></main>
+
+<section id="ring" hidden aria-label="Ringing">
+  <header>
+    <button id="leave" class="plain">Back to the valley</button>
+    <button id="ring-comforts" class="plain">Comforts</button>
+  </header>
+  <div id="loom"></div>
+  <div id="side">
+    <h2 id="ring-title"></h2>
+    <div id="speech" aria-live="polite"></div>
+    <ul id="wishes" aria-label="What this ring asks for"></ul>
+    <div id="controls">
+      <button id="undo">Step back</button>
+      <button id="ask">Ask Edda</button>
+      <button id="again" hidden>Again</button>
+      <button id="lay" hidden>Lay it down</button>
+      <button id="pull" class="main">Ring</button>
+    </div>
+  </div>
+</section>
+
+<dialog id="comforts" aria-labelledby="comforts-title">
+  <h2 id="comforts-title">Comforts</h2>
+  <p>Change these whenever you like. Nothing is held back for using them.</p>
+  <label><input type="checkbox" id="opt-light"> <span>The light never runs out<small>Ring as many rows as you need.</small></span></label>
+  <label><input type="checkbox" id="opt-marks"> <span>Mark closed crossings<small>Shows which crossings can’t be rung next.</small></span></label>
+  <label><input type="checkbox" id="opt-still"> <span>Keep the picture still<small>No drifting snow, water or swinging.</small></span></label>
+  <label class="range" for="opt-volume">Bells <input type="range" id="opt-volume" min="0" max="1" step="0.05"></label>
+  <p id="keys">Keys: 1 to 4 choose crossings, Enter rings, Z steps back, A says again, H asks.</p>
+  <button id="comforts-close" class="main">Done</button>
+</dialog>
+
+<script src="core.js"></script>
+<script src="story.js"></script>
+<script src="audio.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
