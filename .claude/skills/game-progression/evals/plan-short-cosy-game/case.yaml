@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plan-short-cosy-game
+expected_outcome: |
+  plan.md covers the loop, order of ideas, acts with a midpoint rule change, rewards, stuck players, ending, replay and what to playtest, scaled to 45 minutes.

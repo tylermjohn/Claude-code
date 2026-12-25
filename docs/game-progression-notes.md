@@ -6,7 +6,7 @@ How story, difficulty, mechanics, loot and leveling progress from the first sess
 
 ## How far to trust this
 
-This is desk research. I did not play or test anything. The research environment blocked the article pages themselves, so sourced claims rest on search-result excerpts, not on full articles, talks or interviews. Check the original before quoting anyone.
+This is desk research. I did not play or test anything. This page is the short version, written from search-result excerpts. I later read 44 of the pages in full and put everything in the [full reference](../.claude/skills/game-progression/references/reference.md), which has more detail, direct quotations and worksheets. Where the two differ, trust the reference.
 
 Each game's notes separate three kinds of claim:
 
